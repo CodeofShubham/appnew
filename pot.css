@@ -1,0 +1,450 @@
+/* Basic Reset and Variables */
+:root {
+    --primary-color: #A0522D; /* Earthy Brown/Sienna - for the potato theme */
+    --secondary-color: #FFC300; /* Bright Yellow/Gold - fun, energetic accent */
+    --accent-color: #FF5733; /* Playful Orange/Red - for CTAs and emphasis */
+    --text-color: #333;
+    --background-color: #FFF8E1; /* Light creamy yellow/off-white background */
+    --font-family: 'Comic Sans MS', cursive, sans-serif; /* Playful font stack */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    padding-top: 70px; /* Space for fixed header */
+}
+
+/* --- Header & Navigation --- */
+header {
+    background-color: white;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    text-shadow: 1px 1px 0px var(--secondary-color); /* Fun shadow effect */
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* --- Buttons (CTAs) --- */
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--accent-color);
+    color: white !important;
+    text-decoration: none;
+    font-weight: 900;
+    border-radius: 50px; /* Highly rounded, pill-shaped buttons */
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1.1rem;
+    border: 3px solid var(--primary-color); /* Playful border */
+}
+
+.button:hover {
+    background-color: var(--secondary-color);
+    color: var(--text-color) !important;
+    transform: scale(1.05);
+}
+
+.nav-cta {
+    background-color: var(--secondary-color);
+    color: var(--text-color) !important;
+    border: 2px solid var(--primary-color);
+}
+
+.nav-cta:hover {
+    background-color: var(--accent-color);
+    color: white !important;
+}
+
+/* --- Hero Section --- */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px 5%;
+    background: linear-gradient(135deg, #FFEFBA 0%, #FFFFFF 100%); /* Light, bright gradient */
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+/* Potato Visual Styling */
+.potato-visual {
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Eye-catching, playful shadow */
+    box-shadow: 10px 10px 0px var(--secondary-color), 15px 15px 0px var(--accent-color); 
+    transform: rotate(5deg); /* Slightly tilted for fun */
+}
+
+.potato-emoji {
+    font-size: 5rem;
+    line-height: 1;
+}
+
+.potato-message {
+    color: white;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+
+/* --- How It Works Section --- */
+.steps-section {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: var(--background-color);
+}
+
+.steps-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--accent-color);
+    text-decoration: underline wavy var(--secondary-color); /* Wavy underline for playfulness */
+}
+
+.steps-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.step {
+    flex: 1;
+    max-width: 300px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px; /* More rounded corners */
+    border: 3px dashed var(--primary-color); /* Dashed border for a fun touch */
+    box-shadow: 5px 5px 0px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.step:hover {
+    transform: translateY(-5px); /* Lift on hover */
+    background-color: #FEF0C8; /* Slight color change on hover */
+}
+
+.step h3 {
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+/* --- Showcase Section --- */
+.showcase-section {
+    background-color: #E8F5E9; /* A light green to break up the browns/yellows */
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.showcase-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.featured-quote {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--text-color);
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 10px 20px;
+    border-left: 5px solid var(--accent-color);
+}
+
+
+/* --- Footer --- */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px 5%;
+    text-align: center;
+    border-top: 5px solid var(--accent-color);
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: underline;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--secondary-color);
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .potato-visual {
+        margin-bottom: 30px;
+        width: 180px;
+        height: 180px;
+    }
+
+    .steps-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Simple mobile nav menu */
+    nav {
+        display: none; 
+    }
+    
+    header {
+        justify-content: center;
+    }
+}
+/* --- HOMEPAGE EXPANSION SECTIONS --- */
+
+.home-extra-section {
+    padding: 35px 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-banner {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-banner h2 {
+    font-size: 2.2rem;
+    color: var(--primary-color, #8B4513);
+    margin-bottom: 6px;
+}
+
+.section-banner p {
+    font-size: 1.1rem;
+    color: var(--text-color, #3E2723);
+}
+
+/* Spud Hall of Fame Grid */
+.spud-showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 24px;
+}
+
+.showcase-card {
+    padding: 22px;
+    border-radius: 18px;
+    border: 3px dashed var(--primary-color, #8B4513);
+    text-align: center;
+    box-shadow: 5px 5px 0 rgba(139, 69, 19, 0.15);
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.showcase-card:hover {
+    transform: translateY(-4px);
+}
+
+.card-yellow { background-color: #FFFACD; }
+.card-pink   { background-color: #F8D7DA; }
+.card-green  { background-color: #D4EDDA; }
+
+/* Cute Potato-Shaped Message Preview */
+.potato-preview {
+    background-color: #D2A679;
+    color: #2C1608;
+    border: 3px solid #8B4513;
+    border-radius: 55% 45% 50% 50% / 60% 60% 40% 40%;
+    padding: 24px 18px;
+    margin: 0 auto 16px;
+    max-width: 240px;
+    font-weight: bold;
+    font-size: 0.98rem;
+    box-shadow: inset -6px -6px 0 rgba(139, 69, 19, 0.25);
+    transform: rotate(-2deg);
+}
+
+.showcase-card h3 {
+    color: var(--primary-color, #8B4513);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.showcase-card p {
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.mini-cta {
+    display: inline-block;
+    background-color: white;
+    color: var(--primary-color, #8B4513);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 2px solid var(--primary-color, #8B4513);
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mini-cta:hover {
+    background-color: var(--accent-color, #FF5733);
+    color: white;
+}
+
+/* Reviews Box */
+.reviews-container {
+    background-color: white;
+    border: 3px dashed var(--primary-color, #8B4513);
+    border-radius: 20px;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.06);
+}
+
+.reviews-container h2 {
+    color: var(--primary-color, #8B4513);
+    font-size: 1.9rem;
+    margin-bottom: 22px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.review-bubble {
+    background-color: #FFFDF0;
+    border: 2px solid rgba(139, 69, 19, 0.25);
+    border-radius: 14px;
+    padding: 18px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.review-bubble p {
+    font-style: italic;
+    font-size: 0.98rem;
+    margin-bottom: 12px;
+}
+
+.review-bubble span {
+    font-weight: bold;
+    color: var(--primary-color, #8B4513);
+    font-size: 0.9rem;
+}
+
+/* Bottom CTA Banner */
+.home-bottom-cta {
+    padding: 20px 5% 50px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.bottom-cta-box {
+    background-color: #FEF0C8;
+    border: 4px solid var(--primary-color, #8B4513);
+    border-radius: 20px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 6px 6px 0 var(--accent-color, #FF5733);
+}
+
+.bottom-cta-box h2 {
+    color: var(--primary-color, #8B4513);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.bottom-cta-box p {
+    font-size: 1.08rem;
+    margin-bottom: 20px;
+}
+
+.bottom-cta-box .button.primary-cta {
+    display: inline-block;
+    background-color: var(--accent-color, #FF5733);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 13px 28px;
+    border-radius: 30px;
+    border: 3px solid var(--primary-color, #8B4513);
+    box-shadow: 4px 4px 0 var(--primary-color, #8B4513);
+    transition: transform 0.15s ease;
+}
+
+.bottom-cta-box .button.primary-cta:hover {
+    transform: translateY(-2px);
+}

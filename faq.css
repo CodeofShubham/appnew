@@ -1,0 +1,154 @@
+/* --- FAQ PAGE FUN STYLING --- */
+
+.faq-content-fun {
+    padding: 20px 5%;
+    background-color: var(--background-color);
+}
+
+/* Top Pill Banner matching the About Us page */
+.faq-hero-banner {
+    max-width: 600px;
+    margin: 40px auto 20px;
+    text-align: center;
+    padding: 15px 25px;
+    border-radius: 50px / 15px;
+    border: 4px solid var(--primary-color);
+    background-color: white;
+    box-shadow: 6px 6px 0 var(--secondary-color);
+    position: relative;
+}
+
+.faq-hero-banner::before {
+    content: '❓';
+    position: absolute;
+    left: -35px;
+    top: 8px;
+    font-size: 2.8rem;
+    transform: rotate(-12deg);
+}
+
+.faq-title {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin: 0;
+    line-height: 1.1;
+}
+
+.spud-slogan {
+    font-size: 1.15rem;
+    color: var(--text-color);
+    margin: 8px 0 0;
+}
+
+/* Main Dotted Container */
+.content-box {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    border: 3px dashed var(--primary-color);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Interactive Accordion Cards */
+.faq-item {
+    padding: 18px 22px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border: 2px solid transparent;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary-color);
+}
+
+/* Pastel Card Colors matching About Us */
+.card-yellow {
+    background-color: #FFFACD;
+}
+
+.card-pink {
+    background-color: #F8D7DA;
+}
+
+.card-green {
+    background-color: #D4EDDA;
+}
+
+/* Question Heading (Summary) */
+.faq-item summary {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Hide default triangle arrow in Chrome/Safari */
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Custom Potato / Plus indicator on the right */
+.faq-item summary::after {
+    content: '➕';
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+}
+
+.faq-item[open] summary::after {
+    content: '🥔';
+    transform: rotate(15deg);
+}
+
+/* Answer Paragraph */
+.faq-item p {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 2px dashed rgba(0, 0, 0, 0.15);
+    font-size: 1.08rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.faq-item a {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Bottom CTA Box */
+.faq-cta-box {
+    text-align: center;
+    margin-top: 35px;
+    padding: 25px;
+    background-color: #FEF0C8;
+    border: 3px solid var(--primary-color);
+    border-radius: 15px;
+    box-shadow: 4px 4px 0 var(--accent-color);
+}
+
+.faq-cta-box h2 {
+    color: var(--primary-color);
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+}
+
+/* Responsive tweak for smaller screens */
+@media (max-width: 650px) {
+    .faq-hero-banner::before {
+        display: none;
+    }
+    .faq-title {
+        font-size: 2.2rem;
+    }
+    .faq-item summary {
+        font-size: 1.15rem;
+    }
+}

@@ -1,0 +1,151 @@
+/* --- PRIVACY PAGE FUN STYLING --- */
+
+.privacy-content-fun {
+    padding: 20px 5%;
+    background-color: var(--background-color, #FFFDF0);
+}
+
+/* Top Pill Banner matching About & FAQ pages */
+.privacy-hero-banner {
+    max-width: 620px;
+    margin: 40px auto 30px;
+    text-align: center;
+    padding: 18px 30px;
+    border-radius: 50px / 18px;
+    border: 4px solid var(--primary-color, #8B4513);
+    background-color: white;
+    box-shadow: 6px 6px 0 var(--secondary-color, #FFD700);
+    position: relative;
+}
+
+.privacy-hero-banner::before {
+    content: '🕵️';
+    position: absolute;
+    left: -38px;
+    top: 8px;
+    font-size: 2.8rem;
+    transform: rotate(-10deg);
+}
+
+.privacy-title {
+    font-size: 2.8rem;
+    color: var(--primary-color, #8B4513);
+    margin: 0;
+    line-height: 1.1;
+}
+
+.spud-slogan {
+    font-size: 1.1rem;
+    color: var(--text-color, #3E2723);
+    margin: 8px 0 0;
+}
+
+/* Main Dotted Container */
+.content-box {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    border: 3px dashed var(--primary-color, #8B4513);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+}
+
+.last-updated {
+    text-align: right;
+    font-size: 0.95rem;
+    color: #6D4C41;
+    margin-bottom: 20px;
+}
+
+/* Colored Policy Cards */
+.privacy-section {
+    padding: 22px 25px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    border: 2px solid rgba(139, 69, 19, 0.2);
+}
+
+.card-yellow { background-color: #FFFACD; }
+.card-pink   { background-color: #F8D7DA; }
+.card-green  { background-color: #D4EDDA; }
+
+.privacy-section h2 {
+    color: var(--primary-color, #8B4513);
+    font-size: 1.45rem;
+    margin-bottom: 12px;
+    border-bottom: 2px dashed rgba(139, 69, 19, 0.25);
+    padding-bottom: 6px;
+}
+
+.privacy-section p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.privacy-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* Custom Potato Bullet List */
+.spud-list {
+    list-style: none;
+    padding-left: 5px;
+}
+
+.spud-list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.spud-list li::before {
+    content: '🥔';
+    position: absolute;
+    left: 0;
+    top: 1px;
+    font-size: 1rem;
+}
+
+/* Bottom Contact / CTA Box */
+.privacy-cta-box {
+    text-align: center;
+    margin-top: 30px;
+    padding: 25px 20px;
+    background-color: #FEF0C8;
+    border: 3px solid var(--primary-color, #8B4513);
+    border-radius: 15px;
+    box-shadow: 5px 5px 0 var(--accent-color, #FF5733);
+}
+
+.privacy-cta-box h2 {
+    color: var(--primary-color, #8B4513);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.privacy-cta-box p {
+    margin-bottom: 18px;
+    font-size: 1.05rem;
+}
+
+.privacy-cta-box a:not(.button) {
+    color: var(--accent-color, #FF5733);
+    font-weight: bold;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 650px) {
+    .privacy-hero-banner::before {
+        display: none;
+    }
+    .privacy-title {
+        font-size: 2.1rem;
+    }
+    .last-updated {
+        text-align: left;
+    }
+}
